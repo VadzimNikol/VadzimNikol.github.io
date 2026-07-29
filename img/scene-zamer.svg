@@ -1,0 +1,49 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 300">
+  <defs>
+    <linearGradient id="zsky" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#8ec1ec"/><stop offset="1" stop-color="#e0effa"/>
+    </linearGradient>
+    <linearGradient id="zwall" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#f3f5f7"/><stop offset="1" stop-color="#e4e9ee"/>
+    </linearGradient>
+  </defs>
+  <rect width="400" height="300" rx="12" fill="url(#zwall)"/>
+  <!-- окно -->
+  <rect x="96" y="34" width="212" height="168" rx="5" fill="#005a9f"/>
+  <rect x="104" y="42" width="196" height="152" fill="#fff"/>
+  <rect x="111" y="49" width="86" height="138" fill="url(#zsky)"/>
+  <rect x="203" y="49" width="90" height="138" fill="url(#zsky)"/>
+  <ellipse cx="150" cy="80" rx="16" ry="5" fill="#fff" opacity=".9"/>
+  <circle cx="256" cy="76" r="11" fill="#ffd968"/>
+  <path d="M118 49l28 48M132 49l40 70" stroke="#fff" stroke-width="4" opacity=".4"/>
+  <!-- размерные линии: ширина -->
+  <g stroke="#00456f" stroke-width="2.4" fill="#00456f">
+    <path d="M96 222h212" fill="none"/>
+    <path d="M96 214v16M308 214v16" fill="none"/>
+    <path d="M96 222l12-5v10zM308 222l-12-5v10z"/>
+  </g>
+  <rect x="168" y="210" width="68" height="24" rx="6" fill="#fff" stroke="#00456f" stroke-width="2"/>
+  <text x="202" y="227" font-family="Arial, sans-serif" font-size="14" font-weight="bold" fill="#00456f" text-anchor="middle">1300</text>
+  <!-- размерные линии: высота -->
+  <g stroke="#00456f" stroke-width="2.4" fill="#00456f">
+    <path d="M330 34v168" fill="none"/>
+    <path d="M322 34h16M322 202h16" fill="none"/>
+    <path d="M330 34l-5 12h10zM330 202l-5-12h10z"/>
+  </g>
+  <rect x="306" y="104" width="52" height="24" rx="6" fill="#fff" stroke="#00456f" stroke-width="2" transform="rotate(0)"/>
+  <text x="332" y="121" font-family="Arial, sans-serif" font-size="14" font-weight="bold" fill="#00456f" text-anchor="middle">1400</text>
+  <!-- лазерная рулетка с лучом -->
+  <g>
+    <rect x="30" y="238" width="46" height="30" rx="7" fill="#005a9f"/>
+    <rect x="37" y="245" width="20" height="12" rx="3" fill="#cfe6f7"/>
+    <circle cx="66" cy="252" r="4" fill="#d23f3f"/>
+    <path d="M76 252h228" stroke="#d23f3f" stroke-width="2.2" stroke-dasharray="8 7"/>
+    <circle cx="306" cy="252" r="4.5" fill="#d23f3f"/>
+  </g>
+  <!-- планшет с записями -->
+  <g transform="rotate(-6 352 258)">
+    <rect x="326" y="238" width="52" height="44" rx="5" fill="#fff" stroke="#8fa6ba" stroke-width="2.5"/>
+    <rect x="342" y="233" width="20" height="9" rx="3" fill="#8fa6ba"/>
+    <path d="M334 254h36M334 263h28M334 272h32" stroke="#b7c6d4" stroke-width="3" stroke-linecap="round"/>
+  </g>
+</svg>

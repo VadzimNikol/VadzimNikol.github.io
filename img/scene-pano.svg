@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 260">
+  <defs>
+    <linearGradient id="psky" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#7db8e8"/><stop offset=".6" stop-color="#c4e0f5"/><stop offset="1" stop-color="#eaf4fb"/>
+    </linearGradient>
+    <linearGradient id="pwater" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#9fc9ea"/><stop offset="1" stop-color="#7fb4dd"/>
+    </linearGradient>
+  </defs>
+  <rect width="400" height="260" fill="#eef1f4"/>
+  <!-- панорамное остекление в пол -->
+  <rect x="14" y="14" width="372" height="216" rx="6" fill="#005a9f"/>
+  <rect x="21" y="21" width="358" height="202" fill="#fff"/>
+  <rect x="27" y="27" width="110" height="190" fill="url(#psky)"/>
+  <rect x="143" y="27" width="110" height="190" fill="url(#psky)"/>
+  <rect x="259" y="27" width="114" height="190" fill="url(#psky)"/>
+  <!-- пейзаж: озеро, лес, горы -->
+  <g>
+    <path d="M27 150l36-26 34 26 22-16 18 16v67H27z" fill="#8fb6d9" opacity=".8"/>
+    <path d="M143 150l30-22 30 22 26-18 24 18v67H143z" fill="#8fb6d9" opacity=".8"/>
+    <path d="M259 150l34-24 30 24 26-16 24 16v67H259z" fill="#8fb6d9" opacity=".8"/>
+  </g>
+  <g fill="url(#pwater)">
+    <rect x="27" y="180" width="110" height="37"/><rect x="143" y="180" width="110" height="37"/><rect x="259" y="180" width="114" height="37"/>
+  </g>
+  <g stroke="#fff" opacity=".6" stroke-width="2">
+    <path d="M40 192h30M80 200h40M160 190h36M210 202h30M280 194h40M330 204h28"/>
+  </g>
+  <g fill="#4f9268">
+    <path d="M50 180l10-22 10 22z"/><path d="M74 180l8-18 8 18z"/><path d="M170 180l10-22 10 22z"/><path d="M300 180l10-22 10 22z"/><path d="M326 180l8-16 8 16z"/>
+  </g>
+  <circle cx="110" cy="58" r="15" fill="#ffd968"/>
+  <ellipse cx="220" cy="52" rx="24" ry="7" fill="#fff" opacity=".9"/>
+  <ellipse cx="320" cy="70" rx="18" ry="6" fill="#fff" opacity=".8"/>
+  <path d="M36 27l44 76M56 27l62 108M152 27l44 76M268 27l44 76M288 27l60 104" stroke="#fff" stroke-width="5" opacity=".32"/>
+  <!-- кресло у окна -->
+  <g>
+    <rect x="322" y="196" width="52" height="12" rx="5" fill="#8fa6ba"/>
+    <rect x="322" y="178" width="10" height="30" rx="4" fill="#7d96ac"/>
+    <rect x="326" y="206" width="7" height="18" fill="#7d96ac"/><rect x="364" y="206" width="7" height="18" fill="#7d96ac"/>
+  </g>
+  <rect y="230" width="400" height="30" fill="#dfe4e9"/>
+</svg>

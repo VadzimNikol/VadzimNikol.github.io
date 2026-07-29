@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 260">
+  <defs>
+    <linearGradient id="fsky" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#82bbe9"/><stop offset="1" stop-color="#d8ecfa"/>
+    </linearGradient>
+    <linearGradient id="fwall" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#f2f4f6"/><stop offset="1" stop-color="#e2e7ec"/>
+    </linearGradient>
+  </defs>
+  <rect width="400" height="260" fill="url(#fwall)"/>
+  <!-- шторы -->
+  <path d="M18 0h44c-8 60-4 160 6 260H18z" fill="#c9d8e6"/>
+  <path d="M382 0h-44c8 60 4 160-6 260h50z" fill="#c9d8e6"/>
+  <path d="M30 0c6 80 6 180 0 260M46 0c8 80 8 180 2 260M368 0c-6 80-6 180 0 260M352 0c-8 80-8 180-2 260" stroke="#b7c8da" stroke-width="3" fill="none"/>
+  <!-- окно -->
+  <rect x="78" y="26" width="244" height="196" rx="6" fill="#005a9f"/>
+  <rect x="86" y="34" width="228" height="180" fill="#fff"/>
+  <rect x="93" y="41" width="64" height="166" fill="url(#fsky)"/>
+  <rect x="164" y="41" width="72" height="166" fill="url(#fsky)"/>
+  <rect x="243" y="41" width="64" height="166" fill="url(#fsky)"/>
+  <!-- вид: крыши -->
+  <g fill="#9fc2df">
+    <path d="M93 170l20-14 22 14v37H93z"/><path d="M130 176l16-10 11 8v33h-27z"/>
+    <path d="M164 168l24-16 26 16v39h-50z"/><path d="M214 178l12-8 10 7v30h-22z"/>
+    <path d="M243 172l18-12 20 12v35h-38z"/><path d="M283 178l12-8 12 8v29h-24z"/>
+  </g>
+  <circle cx="256" cy="72" r="14" fill="#ffd968"/>
+  <ellipse cx="120" cy="70" rx="18" ry="6" fill="#fff" opacity=".9"/>
+  <ellipse cx="205" cy="92" rx="14" ry="5" fill="#fff" opacity=".8"/>
+  <path d="M100 41l38 66M118 41l52 90" stroke="#fff" stroke-width="5" opacity=".4"/>
+  <rect x="157" y="110" width="6" height="22" rx="3" fill="#c3ccd6"/>
+  <!-- подоконник и цветок -->
+  <rect x="66" y="222" width="268" height="13" rx="5" fill="#d9dee4"/>
+  <g>
+    <path d="M282 222c0-12 6-22 14-27-2 10-5 20-6 27z" fill="#57a873"/>
+    <path d="M292 222c1-14 7-24 15-28-3 12-8 21-9 28z" fill="#3f8f5a"/>
+    <path d="M276 222h30l-4 22c0 3-3 5-6 5h-11c-3 0-5-2-6-5z" fill="#8f5a2e"/>
+  </g>
+</svg>

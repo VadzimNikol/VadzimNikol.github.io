@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 300">
+  <defs>
+    <linearGradient id="mriver" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#9fc9ea"/><stop offset="1" stop-color="#7fb4dd"/>
+    </linearGradient>
+  </defs>
+  <rect width="400" height="300" rx="12" fill="#f0f3f0"/>
+  <!-- река -->
+  <path d="M-10 40c70 30 90 90 70 150-12 40-6 80 14 110h70c-30-40-36-84-22-128 18-56 4-112-52-142z" fill="url(#mriver)"/>
+  <!-- парк -->
+  <ellipse cx="318" cy="64" rx="72" ry="46" fill="#cde7cd"/>
+  <g fill="#8fc79b"><circle cx="296" cy="56" r="10"/><circle cx="330" cy="70" r="12"/><circle cx="348" cy="48" r="9"/></g>
+  <!-- кварталы -->
+  <g fill="#e2e7ec" stroke="#cdd6de" stroke-width="2">
+    <rect x="150" y="120" width="60" height="44" rx="4"/>
+    <rect x="222" y="120" width="72" height="44" rx="4"/>
+    <rect x="306" y="130" width="70" height="52" rx="4"/>
+    <rect x="150" y="178" width="60" height="52" rx="4"/>
+    <rect x="222" y="178" width="72" height="52" rx="4"/>
+    <rect x="150" y="244" width="144" height="40" rx="4"/>
+    <rect x="306" y="196" width="70" height="60" rx="4"/>
+  </g>
+  <!-- улицы -->
+  <g stroke="#fff" stroke-width="9" fill="none">
+    <path d="M140 20v280M120 110h280M120 170h280M120 236h280M300 110v190"/>
+  </g>
+  <g stroke="#d9dee2" stroke-width="2" fill="none">
+    <path d="M140 20v280M120 110h280M120 170h280M120 236h280M300 110v190"/>
+  </g>
+  <!-- здание завода -->
+  <rect x="222" y="178" width="72" height="52" rx="4" fill="#cfe1ef" stroke="#005a9f" stroke-width="3"/>
+  <!-- фирменный пин -->
+  <g>
+    <path d="M258 118a34 34 0 0 0-34 34c0 25 34 62 34 62s34-37 34-62a34 34 0 0 0-34-34z" fill="#005a9f"/>
+    <rect x="242" y="138" width="32" height="26" fill="#fff"/>
+    <rect x="256" y="146" width="5" height="10" fill="#005a9f"/>
+    <circle cx="258" cy="214" r="0" fill="#005a9f"/>
+  </g>
+  <ellipse cx="258" cy="218" rx="20" ry="6" fill="#00456f" opacity=".25"/>
+  <!-- компас -->
+  <g transform="translate(44 244)">
+    <circle r="24" fill="#fff" stroke="#aebfce" stroke-width="3"/>
+    <path d="M0-14 6 6-0 1-6 6z" fill="#d23f3f"/>
+    <text y="-16" font-family="Arial, sans-serif" font-size="11" font-weight="bold" fill="#5c6266" text-anchor="middle">С</text>
+  </g>
+</svg>

@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 290 250">
+  <rect x="4" y="4" width="282" height="242" rx="14" fill="#f6f8f9" stroke="#e4e9ee" stroke-width="1.5"/>
+
+  <rect x="30" y="66" width="140" height="120" rx="10" fill="#fff" stroke="#7c93a6" stroke-width="4"/>
+  <path d="M53 70v112M77 70v112M100 70v112M123 70v112M147 70v112" stroke="#b9c4cf" stroke-width="2.5"/>
+  <rect x="82" y="94" width="20" height="64" rx="3" fill="#5c6266"/>
+
+  <rect x="170" y="76" width="14" height="100" fill="#fff" stroke="#7c93a6" stroke-width="3"/>
+  <rect x="184" y="70" width="10" height="112" fill="#bcdcf4"/>
+  <rect x="194" y="70" width="16" height="112" fill="#eef7fc"/>
+  <rect x="210" y="70" width="10" height="112" fill="#bcdcf4"/>
+  <rect x="220" y="70" width="16" height="112" fill="#eef7fc"/>
+  <rect x="236" y="70" width="10" height="112" fill="#bcdcf4"/>
+  <!-- тёплая дистанционная рамка -->
+  <rect x="194" y="70" width="16" height="4" fill="#c9915a"/>
+  <rect x="194" y="178" width="16" height="4" fill="#c9915a"/>
+  <rect x="220" y="70" width="16" height="4" fill="#c9915a"/>
+  <rect x="220" y="178" width="16" height="4" fill="#c9915a"/>
+  <!-- аргон -->
+  <circle cx="202" cy="102" r="2.2" fill="#ffd968"/>
+  <circle cx="202" cy="150" r="2.2" fill="#ffd968"/>
+  <circle cx="228" cy="118" r="2.2" fill="#ffd968"/>
+  <circle cx="228" cy="146" r="2.2" fill="#ffd968"/>
+
+  <rect x="18" y="16" width="195" height="26" rx="13" fill="#8b969b"/>
+  <text x="115" y="34" font-family="Arial, sans-serif" font-size="12" font-weight="bold" fill="#fff" text-anchor="middle">THERMO · 70 мм · 6 камер</text>
+
+  <g stroke="#00456f" stroke-width="2" fill="#00456f">
+    <path d="M30 200H170"/>
+    <path d="M30 194v12M170 194v12"/>
+    <path d="M30 200l9-4v8zM170 200l-9-4v8z"/>
+  </g>
+  <rect x="76" y="207" width="48" height="20" rx="5" fill="#fff" stroke="#00456f" stroke-width="1.5"/>
+  <text x="100" y="221" font-family="Arial, sans-serif" font-size="12" font-weight="bold" fill="#00456f" text-anchor="middle">70 мм</text>
+
+  <text x="18" y="234" font-family="Arial, sans-serif" font-size="12" fill="#5c6266">Энергопакет: нано-напыление + аргон</text>
+</svg>

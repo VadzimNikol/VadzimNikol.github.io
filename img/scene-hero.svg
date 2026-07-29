@@ -1,0 +1,55 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 440 340">
+  <defs>
+    <linearGradient id="sky" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#7db8e8"/><stop offset=".55" stop-color="#b7d9f4"/><stop offset="1" stop-color="#f2ecd7"/>
+    </linearGradient>
+    <linearGradient id="wall" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#f4f6f8"/><stop offset="1" stop-color="#e7ebef"/>
+    </linearGradient>
+    <linearGradient id="sill" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#ffffff"/><stop offset="1" stop-color="#d9dee4"/>
+    </linearGradient>
+  </defs>
+  <rect width="440" height="340" rx="14" fill="url(#wall)"/>
+  <!-- окно -->
+  <rect x="52" y="26" width="336" height="238" rx="8" fill="#005a9f"/>
+  <rect x="62" y="36" width="316" height="218" rx="4" fill="#fff"/>
+  <rect x="70" y="44" width="146" height="202" fill="url(#sky)"/>
+  <rect x="224" y="44" width="146" height="202" fill="url(#sky)"/>
+  <rect x="216" y="44" width="8" height="202" fill="#fff"/>
+  <!-- вид: солнце, облака, город -->
+  <circle cx="130" cy="86" r="20" fill="#ffd968"/>
+  <circle cx="130" cy="86" r="27" fill="#ffd968" opacity=".25"/>
+  <g fill="#ffffff" opacity=".85">
+    <ellipse cx="270" cy="80" rx="26" ry="9"/><ellipse cx="292" cy="74" rx="18" ry="7"/>
+    <ellipse cx="96" cy="130" rx="20" ry="7"/>
+  </g>
+  <g fill="#8fb6d9">
+    <rect x="74" y="176" width="22" height="70"/><rect x="102" y="160" width="18" height="86"/><rect x="126" y="186" width="26" height="60"/><rect x="158" y="170" width="20" height="76"/><rect x="184" y="192" width="24" height="54"/>
+    <rect x="228" y="182" width="24" height="64"/><rect x="258" y="164" width="18" height="82"/><rect x="282" y="188" width="26" height="58"/><rect x="314" y="172" width="20" height="74"/><rect x="340" y="192" width="24" height="54"/>
+  </g>
+  <g fill="#ffd968" opacity=".7">
+    <rect x="106" y="168" width="4" height="5"/><rect x="112" y="180" width="4" height="5"/><rect x="262" y="172" width="4" height="5"/><rect x="318" y="180" width="4" height="5"/><rect x="288" y="196" width="4" height="5"/>
+  </g>
+  <!-- блики стекла -->
+  <path d="M84 44l52 88M110 44l72 122" stroke="#fff" stroke-width="6" opacity=".35"/>
+  <path d="M240 44l52 88M266 44l72 122" stroke="#fff" stroke-width="6" opacity=".3"/>
+  <!-- ручка -->
+  <rect x="206" y="132" width="7" height="26" rx="3" fill="#c3ccd6"/>
+  <!-- подоконник -->
+  <rect x="38" y="264" width="364" height="16" rx="6" fill="url(#sill)"/>
+  <!-- растение -->
+  <g>
+    <path d="M96 264c0-18 8-34 20-42-2 16-6 30-8 42z" fill="#3f8f5a"/>
+    <path d="M112 264c-2-22 4-40 16-50 0 18-6 38-8 50z" fill="#57a873"/>
+    <path d="M120 264c4-14 14-24 24-27-6 12-14 20-16 27z" fill="#3f8f5a"/>
+    <path d="M90 264h44l-5 30c-1 4-4 6-8 6h-18c-4 0-7-2-8-6z" fill="#a8703f"/>
+    <rect x="90" y="264" width="44" height="7" rx="3" fill="#8f5a2e"/>
+  </g>
+  <!-- чашка -->
+  <g>
+    <rect x="316" y="248" width="26" height="18" rx="4" fill="#fff" stroke="#c3ccd6" stroke-width="2"/>
+    <path d="M342 252h6a5 5 0 0 1 0 10h-6" fill="none" stroke="#c3ccd6" stroke-width="2"/>
+    <path d="M323 240c0-4 4-4 4-8m8 8c0-4 4-4 4-8" stroke="#c3ccd6" stroke-width="2" fill="none" stroke-linecap="round"/>
+  </g>
+</svg>

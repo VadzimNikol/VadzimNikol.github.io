@@ -1,0 +1,48 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 300">
+  <defs>
+    <linearGradient id="fhall" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#eef2f6"/><stop offset="1" stop-color="#dde3e9"/>
+    </linearGradient>
+  </defs>
+  <rect width="400" height="300" rx="12" fill="url(#fhall)"/>
+  <!-- фермы крыши цеха -->
+  <g stroke="#aebfce" stroke-width="5" fill="none">
+    <path d="M0 44h400M0 44l50 26 50-26 50 26 50-26 50 26 50-26 50 26 50-26"/>
+  </g>
+  <path d="M0 70h400" stroke="#c3cfda" stroke-width="3"/>
+  <!-- светильники -->
+  <g fill="#ffd968">
+    <rect x="86" y="74" width="30" height="7" rx="3"/><rect x="196" y="74" width="30" height="7" rx="3"/><rect x="306" y="74" width="30" height="7" rx="3"/>
+  </g>
+  <!-- станок с профилем -->
+  <g>
+    <rect x="28" y="150" width="150" height="76" rx="8" fill="#005a9f"/>
+    <rect x="40" y="162" width="52" height="30" rx="4" fill="#cfe6f7"/>
+    <path d="M46 176h40M46 184h28" stroke="#005a9f" stroke-width="4" stroke-linecap="round"/>
+    <circle cx="150" cy="176" r="15" fill="#00456f"/>
+    <path d="M150 164v24M138 176h24" stroke="#7db8e8" stroke-width="4"/>
+    <!-- профиль на подаче -->
+    <rect x="0" y="132" width="212" height="14" rx="4" fill="#fff" stroke="#8fa6ba" stroke-width="3"/>
+    <rect x="28" y="226" width="16" height="34" fill="#00456f"/><rect x="162" y="226" width="16" height="34" fill="#00456f"/>
+  </g>
+  <!-- стопка готовых окон -->
+  <g>
+    <g transform="translate(232 118) skewX(-8)">
+      <rect width="120" height="150" rx="4" fill="#005a9f"/>
+      <rect x="8" y="8" width="104" height="134" fill="#dcecf8"/>
+      <rect x="54" y="8" width="9" height="134" fill="#005a9f"/>
+      <path d="M18 8l30 52" stroke="#fff" stroke-width="4" opacity=".5"/>
+    </g>
+    <g transform="translate(256 128) skewX(-8)">
+      <rect width="120" height="150" rx="4" fill="#0a6cb4"/>
+      <rect x="8" y="8" width="104" height="134" fill="#e6f2fb"/>
+      <rect x="54" y="8" width="9" height="134" fill="#0a6cb4"/>
+      <path d="M20 8l32 56M40 8l44 78" stroke="#fff" stroke-width="4" opacity=".55"/>
+    </g>
+    <!-- подставка-пирамида -->
+    <rect x="222" y="272" width="170" height="10" rx="4" fill="#8fa6ba"/>
+  </g>
+  <!-- пол -->
+  <rect y="284" width="400" height="16" fill="#cdd6de"/>
+  <path d="M60 284l16-16M140 284l16-16M300 284l14-14" stroke="#bcc7d1" stroke-width="3"/>
+</svg>

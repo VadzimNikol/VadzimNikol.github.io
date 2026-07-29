@@ -1,0 +1,51 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 260">
+  <defs>
+    <linearGradient id="hsky" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#8ec1ec"/><stop offset="1" stop-color="#e8f3fc"/>
+    </linearGradient>
+  </defs>
+  <rect width="400" height="260" fill="url(#hsky)"/>
+  <circle cx="330" cy="52" r="18" fill="#ffd968"/>
+  <ellipse cx="96" cy="48" rx="26" ry="8" fill="#fff" opacity=".9"/>
+  <ellipse cx="196" cy="34" rx="18" ry="6" fill="#fff" opacity=".8"/>
+  <!-- газон -->
+  <rect y="208" width="400" height="52" fill="#9cc79b"/>
+  <path d="M0 208h400" stroke="#86b487" stroke-width="3"/>
+  <!-- дом -->
+  <path d="M70 130 200 52l130 78v92H70z" fill="#f6f1e7"/>
+  <path d="M52 140 200 46l148 94" fill="none" stroke="#6b503a" stroke-width="12" stroke-linecap="round"/>
+  <rect x="70" y="130" width="260" height="6" fill="#e4dccb"/>
+  <!-- окна с ламинацией -->
+  <g>
+    <rect x="96" y="150" width="66" height="58" rx="3" fill="#6b503a"/>
+    <rect x="101" y="155" width="56" height="48" fill="#bcdcf4"/>
+    <rect x="126" y="155" width="6" height="48" fill="#6b503a"/>
+    <path d="M104 155l20 30" stroke="#fff" stroke-width="4" opacity=".5"/>
+  </g>
+  <g>
+    <rect x="238" y="150" width="66" height="58" rx="3" fill="#6b503a"/>
+    <rect x="243" y="155" width="56" height="48" fill="#bcdcf4"/>
+    <rect x="268" y="155" width="6" height="48" fill="#6b503a"/>
+    <path d="M246 155l20 30" stroke="#fff" stroke-width="4" opacity=".5"/>
+  </g>
+  <!-- фронтонное окно -->
+  <g>
+    <rect x="182" y="86" width="36" height="30" rx="3" fill="#6b503a"/>
+    <rect x="186" y="90" width="28" height="22" fill="#bcdcf4"/>
+  </g>
+  <!-- дверь -->
+  <rect x="182" y="150" width="40" height="58" rx="3" fill="#5d4632"/>
+  <circle cx="214" cy="180" r="3" fill="#d9c9a8"/>
+  <!-- дерево -->
+  <g>
+    <rect x="34" y="160" width="12" height="52" rx="4" fill="#7a5b40"/>
+    <circle cx="40" cy="132" r="34" fill="#5f9f74"/>
+    <circle cx="20" cy="150" r="22" fill="#6dab84"/>
+    <circle cx="62" cy="150" r="20" fill="#6dab84"/>
+  </g>
+  <!-- кусты -->
+  <circle cx="352" cy="206" r="16" fill="#6dab84"/>
+  <circle cx="376" cy="210" r="12" fill="#5f9f74"/>
+  <!-- дорожка -->
+  <path d="M188 260c2-20 6-38 14-52h14c-6 16-9 34-10 52z" fill="#d8d3c4"/>
+</svg>

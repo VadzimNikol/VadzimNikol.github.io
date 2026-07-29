@@ -1,0 +1,71 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="360" height="360" viewBox="0 0 360 360">
+  <!-- Фирменный паттерн OKNOLIT: 12 иконок окон по эталонной странице брендбука
+       «ФИРМЕННЫЙ ПАТТЕРН» + диагональные штрихи-разделители. Одноцветный
+       (для CSS-маски currentColor), плотность и состав — по образцу. -->
+  <g fill="none" stroke="#000" stroke-width="3">
+    <!-- ряд 1: малое окно · 2-створка · высокое с раскосами (X) · арка с импостом -->
+    <rect x="14" y="30" width="20" height="20" rx="1.5"/>
+    <path d="M24 30v20"/>
+
+    <rect x="60" y="24" width="34" height="26" rx="1.5"/>
+    <path d="M77 24v26"/>
+
+    <rect x="122" y="14" width="22" height="40" rx="1.5"/>
+    <path d="M122 14l22 40M144 14l-22 40"/>
+
+    <path d="M184 30a14 14 0 0 1 28 0v22h-28z"/>
+    <path d="M198 30v22"/>
+
+    <path d="M32 48l16-16 16 16" stroke-width="2.4"/>
+  </g>
+
+  <g fill="none" stroke="#000" stroke-width="3">
+    <!-- ряд 2: 2-створка · 3-створка · арка узкая · раскосы вторая -->
+    <rect x="16" y="98" width="36" height="30" rx="1.5"/>
+    <path d="M34 98v30"/>
+
+    <rect x="86" y="94" width="52" height="34" rx="1.5"/>
+    <path d="M103 94v34M120 94v34"/>
+
+    <path d="M172 96a11 11 0 0 1 22 0v32h-22z"/>
+
+    <rect x="228" y="92" width="24" height="38" rx="1.5"/>
+    <path d="M228 92l24 38M252 92l-24 38"/>
+
+    <path d="M18 132l14-14M270 100l14 14" stroke-width="2.2"/>
+  </g>
+
+  <g fill="none" stroke="#000" stroke-width="3">
+    <!-- ряд 3: дверь-окно с цоколем · 2-створка с цоколем · раскос диагональный (створка) · треугольник -->
+    <rect x="22" y="168" width="18" height="40" rx="1.5"/>
+    <path d="M22 194h18" stroke-width="2"/>
+    <path d="M24 200h14M25 204h12" stroke-width="1.6"/>
+
+    <rect x="76" y="166" width="34" height="42" rx="1.5"/>
+    <path d="M93 166v42"/>
+    <path d="M78 202h14M79 206h12" stroke-width="1.6"/>
+
+    <path d="M148 168h30v40h-30z"/>
+    <path d="M148 168l30 40" stroke-width="2.2"/>
+
+    <path d="M222 208l16-28 16 28z"/>
+
+    <path d="M40 178l-12 12M292 176l12 12" stroke-width="2.2"/>
+  </g>
+
+  <g fill="none" stroke="#000" stroke-width="3">
+    <!-- ряд 4: малое окно · арка широкая с импостом · высокое узкое · 2-створка -->
+    <rect x="18" y="256" width="22" height="22" rx="1.5"/>
+    <path d="M29 256v22"/>
+
+    <path d="M78 258a17 17 0 0 1 34 0v24h-34z"/>
+    <path d="M95 258v24"/>
+
+    <rect x="150" y="248" width="18" height="38" rx="1.5"/>
+
+    <rect x="206" y="252" width="36" height="30" rx="1.5"/>
+    <path d="M224 252v30"/>
+
+    <path d="M44 282l14-14M256 254l14 14" stroke-width="2.2"/>
+  </g>
+</svg>

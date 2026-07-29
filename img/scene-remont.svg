@@ -1,0 +1,49 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 300">
+  <defs>
+    <linearGradient id="rsky" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#8ec1ec"/><stop offset="1" stop-color="#e2f0fb"/>
+    </linearGradient>
+  </defs>
+  <rect width="400" height="300" rx="12" fill="#eef1f4"/>
+  <!-- угол створки крупным планом -->
+  <g>
+    <path d="M40 40h250v190H40z" fill="#fff"/>
+    <path d="M40 40h250v22H62v168H40z" fill="#005a9f"/>
+    <path d="M62 62h228v14H76v154H62z" fill="#e3e8ed"/>
+    <rect x="76" y="76" width="214" height="154" fill="url(#rsky)"/>
+    <ellipse cx="150" cy="120" rx="20" ry="6" fill="#fff" opacity=".9"/>
+    <circle cx="240" cy="112" r="13" fill="#ffd968"/>
+    <path d="M92 76l40 68M112 76l56 96" stroke="#fff" stroke-width="5" opacity=".4"/>
+  </g>
+  <!-- петля -->
+  <g>
+    <rect x="46" y="96" width="26" height="58" rx="5" fill="#8fa6ba"/>
+    <circle cx="59" cy="108" r="4" fill="#5c7288"/>
+    <circle cx="59" cy="142" r="4" fill="#5c7288"/>
+    <rect x="52" y="118" width="14" height="14" rx="3" fill="#aebfce"/>
+  </g>
+  <!-- шестигранный ключ с дугой вращения -->
+  <g>
+    <path d="M96 210 96 174 122 174" stroke="#00456f" stroke-width="10" stroke-linecap="round" fill="none"/>
+    <path d="M138 160a44 44 0 0 0-20-24" stroke="#3f8f5a" stroke-width="4" fill="none" stroke-dasharray="7 6"/>
+    <path d="M141 166l-1-13-11 7z" fill="#3f8f5a"/>
+  </g>
+  <!-- отвёртка -->
+  <g transform="rotate(24 320 210)">
+    <rect x="292" y="196" width="44" height="16" rx="7" fill="#d23f3f"/>
+    <rect x="336" y="200" width="34" height="8" rx="3" fill="#8fa6ba"/>
+  </g>
+  <!-- рулон уплотнителя -->
+  <g>
+    <circle cx="112" cy="262" r="26" fill="none" stroke="#2e2a26" stroke-width="9"/>
+    <circle cx="112" cy="262" r="12" fill="none" stroke="#2e2a26" stroke-width="7"/>
+    <path d="M138 262c34 4 62 4 96 0" stroke="#2e2a26" stroke-width="8" fill="none" stroke-linecap="round"/>
+  </g>
+  <!-- капля смазки -->
+  <g>
+    <rect x="330" y="246" width="26" height="38" rx="6" fill="#005a9f"/>
+    <rect x="337" y="236" width="12" height="12" rx="3" fill="#00456f"/>
+    <path d="M343 232v-8" stroke="#00456f" stroke-width="5" stroke-linecap="round"/>
+    <circle cx="322" cy="286" r="5" fill="#7db8e8"/>
+  </g>
+</svg>

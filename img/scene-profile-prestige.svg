@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 350 250">
+  <rect x="4" y="4" width="342" height="242" rx="14" fill="#f6f8f9" stroke="#e4e9ee" stroke-width="1.5"/>
+
+  <rect x="26" y="66" width="170" height="120" rx="10" fill="#fff" stroke="#7c93a6" stroke-width="4"/>
+  <path d="M50 70v112M75 70v112M99 70v112M123 70v112M147 70v112M172 70v112" stroke="#b9c4cf" stroke-width="2.5"/>
+  <rect x="104" y="94" width="26" height="64" rx="3" fill="#5c6266"/>
+
+  <rect x="196" y="76" width="14" height="100" fill="#fff" stroke="#7c93a6" stroke-width="3"/>
+  <rect x="210" y="70" width="9" height="112" fill="#bcdcf4"/>
+  <rect x="219" y="70" width="13" height="112" fill="#eef7fc"/>
+  <rect x="232" y="70" width="9" height="112" fill="#bcdcf4"/>
+  <rect x="241" y="70" width="13" height="112" fill="#eef7fc"/>
+  <rect x="254" y="70" width="9" height="112" fill="#bcdcf4"/>
+  <rect x="263" y="70" width="13" height="112" fill="#eef7fc"/>
+  <rect x="276" y="70" width="9" height="112" fill="#bcdcf4"/>
+
+  <rect x="300" y="150" width="34" height="24" rx="5" fill="#5a4028" stroke="#fff" stroke-width="2"/>
+  <text x="317" y="188" font-family="Arial, sans-serif" font-size="9.5" fill="#5c6266" text-anchor="middle">любой цвет</text>
+
+  <rect x="18" y="16" width="215" height="26" rx="13" fill="#cb1d4c"/>
+  <text x="125" y="34" font-family="Arial, sans-serif" font-size="12" font-weight="bold" fill="#fff" text-anchor="middle">PRESTIGE · 82 мм · 7 камер</text>
+
+  <g stroke="#00456f" stroke-width="2" fill="#00456f">
+    <path d="M26 200H196"/>
+    <path d="M26 194v12M196 194v12"/>
+    <path d="M26 200l9-4v8zM196 200l-9-4v8z"/>
+  </g>
+  <rect x="87" y="207" width="48" height="20" rx="5" fill="#fff" stroke="#00456f" stroke-width="1.5"/>
+  <text x="111" y="221" font-family="Arial, sans-serif" font-size="12" font-weight="bold" fill="#00456f" text-anchor="middle">82 мм</text>
+
+  <text x="18" y="234" font-family="Arial, sans-serif" font-size="12" fill="#5c6266">Мультифункциональный пакет · до 54 мм</text>
+</svg>

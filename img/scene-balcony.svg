@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 260">
+  <defs>
+    <linearGradient id="bsky" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#8ec1ec"/><stop offset="1" stop-color="#e2f1fb"/>
+    </linearGradient>
+  </defs>
+  <rect width="400" height="260" fill="#eef1f4"/>
+  <!-- остекление лоджии -->
+  <rect x="18" y="22" width="364" height="172" rx="6" fill="#005a9f"/>
+  <rect x="26" y="30" width="348" height="156" fill="#fff"/>
+  <rect x="33" y="37" width="76" height="118" fill="url(#bsky)"/>
+  <rect x="117" y="37" width="76" height="118" fill="url(#bsky)"/>
+  <rect x="201" y="37" width="76" height="118" fill="url(#bsky)"/>
+  <rect x="285" y="37" width="82" height="118" fill="url(#bsky)"/>
+  <!-- нижний глухой ярус -->
+  <rect x="33" y="162" width="334" height="17" fill="#e7ebef"/>
+  <!-- зелень за окном -->
+  <g fill="#6dab84">
+    <circle cx="70" cy="128" r="26"/><circle cx="98" cy="140" r="18"/>
+    <circle cx="150" cy="132" r="22"/><circle cx="238" cy="136" r="24"/>
+    <circle cx="322" cy="128" r="26"/><circle cx="352" cy="142" r="16"/>
+  </g>
+  <g fill="#4f9268">
+    <circle cx="84" cy="142" r="14"/><circle cx="252" cy="146" r="13"/><circle cx="336" cy="144" r="13"/>
+  </g>
+  <circle cx="120" cy="62" r="13" fill="#ffd968"/>
+  <ellipse cx="230" cy="60" rx="20" ry="6" fill="#fff" opacity=".9"/>
+  <path d="M40 37l30 52M56 37l44 76M208 37l30 52M292 37l34 58" stroke="#fff" stroke-width="5" opacity=".38"/>
+  <!-- пол-плитка -->
+  <rect y="194" width="400" height="66" fill="#dfe4e9"/>
+  <path d="M0 216h400M0 238h400M60 194l-14 66M140 194l-10 66M220 194l-6 66M300 194l-2 66" stroke="#cbd3da" stroke-width="2"/>
+  <!-- кресло -->
+  <g>
+    <rect x="296" y="196" width="64" height="14" rx="6" fill="#8fa6ba"/>
+    <rect x="296" y="176" width="12" height="34" rx="5" fill="#7d96ac"/>
+    <rect x="300" y="208" width="8" height="22" fill="#7d96ac"/><rect x="348" y="208" width="8" height="22" fill="#7d96ac"/>
+  </g>
+  <!-- растение в кадке -->
+  <g>
+    <path d="M56 196c-2-20 6-36 18-44-4 16-10 32-12 44z" fill="#57a873"/>
+    <path d="M66 196c2-16 12-28 22-32-8 12-16 24-18 32z" fill="#3f8f5a"/>
+    <rect x="48" y="196" width="36" height="26" rx="4" fill="#a8703f"/>
+  </g>
+</svg>
